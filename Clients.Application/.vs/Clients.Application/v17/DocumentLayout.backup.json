@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.Application\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF48E59A-A4C6-4B4F-A49D-17715478FC01}|..\\Clients.API\\Clients.API.csproj|c:\\users\\sajid\\onedrive\\desktop\\clientcrud\\clients.api\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A44AA045-A464-A073-EA81-E37F5D0D50FD}|..\\Clients.Infrastructure\\Clients.Infrastructure.csproj|c:\\users\\sajid\\onedrive\\desktop\\clientcrud\\clients.infrastructure\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF48E59A-A4C6-4B4F-A49D-17715478FC01}|..\\Clients.API\\Clients.API.csproj|c:\\users\\sajid\\onedrive\\desktop\\clientcrud\\clients.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D8625C-20A8-4EAB-A052-FD9F1D3CAFC3}|Clients.Application.csproj|c:\\users\\sajid\\onedrive\\desktop\\clientcrud\\clients.application\\handlers\\updateclienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5D8625C-20A8-4EAB-A052-FD9F1D3CAFC3}|Clients.Application.csproj|solutionrelative:handlers\\updateclienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D8625C-20A8-4EAB-A052-FD9F1D3CAFC3}|Clients.Application.csproj|c:\\users\\sajid\\onedrive\\desktop\\clientcrud\\clients.application\\handlers\\getclientbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5D8625C-20A8-4EAB-A052-FD9F1D3CAFC3}|Clients.Application.csproj|solutionrelative:handlers\\getclientbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.API\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "..\\Clients.API\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.API\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "..\\Clients.API\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:43:17.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.API\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Clients.API\\Program.cs",
+              "ToolTip": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.API\\Program.cs",
+              "RelativeToolTip": "..\\Clients.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:41:45.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.Infrastructure\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "..\\Clients.Infrastructure\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.Infrastructure\\ClientRepository.cs",
+              "RelativeToolTip": "..\\Clients.Infrastructure\\ClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:36:42.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateClientHandler.cs",
+              "DocumentMoniker": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.Application\\Handlers\\UpdateClientHandler.cs",
+              "RelativeDocumentMoniker": "Handlers\\UpdateClientHandler.cs",
+              "ToolTip": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.Application\\Handlers\\UpdateClientHandler.cs",
+              "RelativeToolTip": "Handlers\\UpdateClientHandler.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA8wCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:35:51.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetClientByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.Application\\Handlers\\GetClientByIdHandler.cs",
+              "RelativeDocumentMoniker": "Handlers\\GetClientByIdHandler.cs",
+              "ToolTip": "C:\\Users\\sajid\\OneDrive\\Desktop\\ClientCRUD\\Clients.Application\\Handlers\\GetClientByIdHandler.cs",
+              "RelativeToolTip": "Handlers\\GetClientByIdHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T04:34:35.878Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

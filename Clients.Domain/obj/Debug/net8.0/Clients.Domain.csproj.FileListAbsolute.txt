@@ -1,0 +1,11 @@
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\bin\Debug\net8.0\Clients.Domain.deps.json
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\bin\Debug\net8.0\Clients.Domain.dll
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\bin\Debug\net8.0\Clients.Domain.pdb
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\obj\Debug\net8.0\Clients.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\obj\Debug\net8.0\Clients.Domain.AssemblyInfoInputs.cache
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\obj\Debug\net8.0\Clients.Domain.AssemblyInfo.cs
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\obj\Debug\net8.0\Clients.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\obj\Debug\net8.0\Clients.Domain.dll
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\obj\Debug\net8.0\refint\Clients.Domain.dll
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\obj\Debug\net8.0\Clients.Domain.pdb
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Domain\obj\Debug\net8.0\ref\Clients.Domain.dll

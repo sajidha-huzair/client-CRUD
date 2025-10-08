@@ -1,0 +1,15 @@
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\bin\Debug\net8.0\Clients.Application.deps.json
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\bin\Debug\net8.0\Clients.Application.dll
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\bin\Debug\net8.0\Clients.Application.pdb
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\bin\Debug\net8.0\Clients.Domain.dll
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\bin\Debug\net8.0\Clients.Domain.pdb
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\Clients.Application.csproj.AssemblyReference.cache
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\Clients.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\Clients.Application.AssemblyInfoInputs.cache
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\Clients.Application.AssemblyInfo.cs
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\Clients.Application.csproj.CoreCompileInputs.cache
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\Clients..4FCA5E05.Up2Date
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\Clients.Application.dll
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\refint\Clients.Application.dll
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\Clients.Application.pdb
+C:\Users\sajid\OneDrive\Desktop\ClientCRUD\Clients.Application\obj\Debug\net8.0\ref\Clients.Application.dll
